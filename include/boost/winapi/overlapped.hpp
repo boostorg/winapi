@@ -27,8 +27,8 @@ namespace winapi {
 typedef struct BOOST_MAY_ALIAS _OVERLAPPED {
     ULONG_PTR_ Internal;
     ULONG_PTR_ InternalHigh;
-    union {
-        BOOST_WINAPI_DETAIL_EXTENSION struct {
+    BOOST_WINAPI_DETAIL_EXTENSION union {
+        struct {
             DWORD_ Offset;
             DWORD_ OffsetHigh;
         };
